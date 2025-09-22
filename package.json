@@ -5,7 +5,13 @@
   "type": "module",
   "description": "Código Rosa - Organización sin fines de lucro dedicada al empoderamiento femenino, igualdad de género y proyectos sociales.",
   "author": "Organización Código Rosa",
-  "keywords": ["empoderamiento-femenino", "igualdad-genero", "ong", "react", "proyectos-sociales"],
+  "keywords": [
+    "empoderamiento-femenino",
+    "igualdad-genero",
+    "ong",
+    "react",
+    "proyectos-sociales"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
